@@ -9,9 +9,7 @@ mov bx, test
 call print
 
 mov cx, 5
-.my_loop:
-	call newline
-	loop .my_loop
+call loopfunc
 
 mov bx, test
 call print

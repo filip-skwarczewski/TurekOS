@@ -27,3 +27,9 @@ newline:
 	int 0x10
 	popa
 	ret
+
+
+loopfunc:
+	mov bx, test
+	call print
+	loop loopfunc
