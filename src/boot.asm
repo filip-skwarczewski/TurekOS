@@ -3,13 +3,24 @@
 mov bx, HELLO
 call print
 
-mov bx,0x0A
-call print
+call newline
 
 mov bx, test
 call print
 
+mov cx, 5
+.my_loop:
+	call newline
+	loop .my_loop
+
+mov bx, test
+call print
+
+
+jmp $
+
 %include "boot_print.asm"
+
 
 test:
 	db 'Test', 0
